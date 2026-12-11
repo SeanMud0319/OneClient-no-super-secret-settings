@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "no_super_secret_settings",
+	"version": "${version}",
+	"name": "No Super Secret Settings",
+	"description": "Removes the \"Super Secret Settings...\" button from the Options screen.",
+	"authors": ["SeanMud0319"],
+	"contact": {
+		"homepage": "https://github.com/SeanMud0319/OneClient-no-super-secret-settings",
+		"sources": "https://github.com/SeanMud0319/OneClient-no-super-secret-settings",
+		"issues": "https://github.com/SeanMud0319/OneClient-no-super-secret-settings/issues"
+	},
+	"license": "MIT",
+	"environment": "client",
+	"mixins": [
+		"no_super_secret_settings.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "1.8.9"
+	}
+}
